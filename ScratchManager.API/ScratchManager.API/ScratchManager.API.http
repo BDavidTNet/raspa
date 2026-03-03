@@ -1,0 +1,6 @@
+@ScratchManager.API_HostAddress = http://localhost:5149
+
+GET {{ScratchManager.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

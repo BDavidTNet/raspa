@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="ScratchManager.API/ScratchManager.API.csproj">
+    <BuildDependency Project="ScratchManager.Application/ScratchManager.Application.csproj" />
+    <BuildDependency Project="ScratchManager.Shared/ScratchManager.Shared.csproj" />
+  </Project>
+  <Project Path="ScratchManager.Application/ScratchManager.Application.csproj">
+    <BuildDependency Project="ScratchManager.Domain/ScratchManager.Domain.csproj" />
+    <BuildDependency Project="ScratchManager.Reports/ScratchManager.Reports.csproj" />
+    <BuildDependency Project="ScratchManager.Shared/ScratchManager.Shared.csproj" />
+  </Project>
+  <Project Path="ScratchManager.Domain/ScratchManager.Domain.csproj">
+    <BuildDependency Project="ScratchManager.Shared/ScratchManager.Shared.csproj" />
+  </Project>
+  <Project Path="ScratchManager.Infrastructure/ScratchManager.Infrastructure.csproj">
+    <BuildDependency Project="ScratchManager.Domain/ScratchManager.Domain.csproj" />
+    <BuildDependency Project="ScratchManager.Shared/ScratchManager.Shared.csproj" />
+    <BuildDependency Project="ScratchManager.Utility/ScratchManager.Utility.csproj" />
+  </Project>
+  <Project Path="ScratchManager.Reports/ScratchManager.Reports.csproj" />
+  <Project Path="ScratchManager.Shared/ScratchManager.Shared.csproj" />
+  <Project Path="ScratchManager.Tests/ScratchManager.Tests.csproj" />
+  <Project Path="ScratchManager.Utility/ScratchManager.Utility.csproj" />
+</Solution>
